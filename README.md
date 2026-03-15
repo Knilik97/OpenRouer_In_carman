@@ -14,7 +14,7 @@
 2. **Клонирование проекта**
    ```bash
    # Клонируйте репозиторий
-   git clone https://github.com/neuro-fill/51-lesson.git
+   git clone https://github.com/neuro-fill/51-lesson.git](https://github.com/Knilik97/OpenRouer_In_carman)
    # Перейдите в директорию проекта
    cd 51-lesson
    ```
